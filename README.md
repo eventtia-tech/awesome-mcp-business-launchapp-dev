@@ -92,6 +92,7 @@ Tasks, projects, boards, wikis and issue tracking.
 - [Asana MCP server](https://developers.asana.com/docs/using-asanas-mcp-server) 🏢 ☁️ — Asana's MCP server lets AI assistants and other applications access the Asana Work Graph.
 - [Atlassian MCP Server](https://github.com/atlassian/atlassian-mcp-server) 🏢 🟢 ☁️ ⭐ — Atlassian's official remote MCP server for Jira, Confluence, Jira Service Management, Bitbucket and Compass.
 - [ClickUp MCP](https://clickup.com/integrations/mcp) 🏢 ☁️ — ClickUp's MCP server signs in through ClickUp OAuth and works with Claude, ChatGPT, Cursor, Copilot Studio and other MCP clients; calls are rate limited per person over a rolling 24 hours.
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) 🏢 ☁️ — Eventtia's hosted MCP server connects AI assistants to Eventtia to manage events, attendees, registrations, agendas, check-ins and payments; included in every Eventtia plan.
 - [Linear MCP server](https://linear.app/docs/mcp) 🏢 ☁️ — Centrally hosted Linear server with tools for finding, creating and updating issues, projects and comments.
 - [monday.com MCP](https://github.com/mondaycom/mcp) 🏢 🟢 ☁️ — monday.com's MCP and agent toolkit, with a hosted MCP option recommended in the README.
 - [Notion MCP](https://developers.notion.com/guides/mcp/overview) 🏢 ☁️ — Notion's MCP lets an AI assistant search a workspace, create and edit pages, and manage databases.
